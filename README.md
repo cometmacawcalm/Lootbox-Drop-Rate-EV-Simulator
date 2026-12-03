@@ -26,4 +26,4 @@
 Ready to analyze your favorite game's drop rates? Head over to the releases section to download the latest version of the simulator.
 
 👉 **[Download from Releases](../../releases)**
-                                     
+                                      
